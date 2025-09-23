@@ -1,0 +1,1 @@
+No existen requerimientos especiales para este cuaderno, más que los mencionados en README.md
