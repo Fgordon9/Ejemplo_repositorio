@@ -1,2 +1,2 @@
-# Ejemplo_repositorio
-Este es un ejemplo de como crear un repositorio 
+# TU2_Espacios_de_color
+Trabajo Unidad 2
